@@ -1125,7 +1125,7 @@ ja:{
 }};
 var lang = "en";
 function t(key){var s=STR[lang][key];return s===undefined?STR.en[key]:s;}
-function tf(key,map){var s=t(key);for(var k in map){s=String(s).replace("{"+k+"}",map[k]);}return s;}
+function tf(key,map){var s=t(key);for(var k in map){s=String(s).split("{"+k+"}").join(String(map[k]));}return s;}
 function betTypeName(bt){return t("bet"+bt.charAt(0).toUpperCase()+bt.slice(1));}
 </script>
 <script>
